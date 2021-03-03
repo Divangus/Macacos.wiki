@@ -4,3 +4,20 @@
 In this game the evil Shredder kidnaps they friend April O'Neil and his mentor Splinter. The objective of our protagonists is to rescue their friends and defeat Shredder. The player will have the option to take control of one of the four turtles and pass throught different levels and bosses.
 
 ![Image of TMNT](https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg)
+
+# Team Members
+David Benages Calzada
+* a
+* Github:
+Marina Albalà Vizcaino
+* a
+* Github:
+Albert Martin Lucena
+* a
+* Github:
+Joan Castellvi Carranza
+* a
+* Github:
+Llorenç Capó Ripoll
+* a
+* Github:
