@@ -12,12 +12,15 @@ David Benages Calzada
 Marina Albalà Vizcaino
 * a
 * Github:
+
 Albert Martin Lucena
 * a
 * Github:
+
 Joan Castellvi Carranza
 * a
 * Github:
+
 Llorenç Capó Ripoll
 * a
 * Github:
