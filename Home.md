@@ -8,19 +8,20 @@ In this game the evil Shredder kidnaps they friend April O'Neil and his mentor S
 # Team Members
 David Benages Calzada
 * a
-* Github:
+* Github: [Divangus](https://github.com/Divangus)
+
 Marina Albalà Vizcaino
 * a
-* Github:
+* Github: [Marina](https://github.com/Vizalt)
 
 Albert Martin Lucena
 * a
-* Github:
+* Github: [T4skar](https://github.com/T4skar)
 
 Joan Castellvi Carranza
 * a
-* Github:
+* Github: [PinChimera](https://github.com/PinChimera)
 
 Llorenç Capó Ripoll
 * a
-* Github:
+* Github: [LlorencCapo](https://github.com/LlorencCapo)
