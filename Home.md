@@ -3,4 +3,4 @@
 
 In this game the evil Shredder kidnaps they friend April O'Neil and his mentor Splinter. The objective of our protagonists is to rescue their friends and defeat Shredder. The player will have the option to take control of one of the four turtles and pass throught different levels and bosses.
 
-![Image of TMNT](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.kotaku.com.au%2F2019%2F12%2Fteenage-mutant-ninja-turtles-was-arcade-co-op-action-at-its-finest%2F&psig=AOvVaw2mzsqIiNc9now9Rq87yph0&ust=1614880716751000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMC38s_ZlO8CFQAAAAAdAAAAABAs)
+![Image of TMNT](https://i.kinja-img.com/gawker-media/image/upload/t_original/umdksqwnngna5rrfs5lk.jpg)
