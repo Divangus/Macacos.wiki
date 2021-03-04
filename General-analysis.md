@@ -14,7 +14,7 @@ Traditional bet 'em ups take place in [scrolling](https://en.wikipedia.org/wiki/
 The first beat 'em up game was [Kung-Fu Master](https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)), realeased in 1984. Some other popular games of the genre are [Streets of Rage](https://en.wikipedia.org/wiki/Streets_of_Rage), [Final Fight](https://en.wikipedia.org/wiki/Final_Fight_(video_game)) and [Golden Axe](https://en.wikipedia.org/wiki/Golden_Axe_(video_game))
 
 ![Image of Kung-Fu Master](https://i.blogs.es/eedc94/kungfu/450_1000.jpg) 
-###### Image of Kung-Fu Master(1984) 
+###### *Image of Kung-Fu Master(1984)* 
 
 
 
