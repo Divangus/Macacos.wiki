@@ -11,9 +11,13 @@ Teenage Mutant Ninja Turtles is a pixel art game. Based on the first season of t
 
 ![](https://www.spriters-resource.com/resources/sheets/30/32980.png?updated=1460956472)
 
+![](https://www.spriters-resource.com/resources/sheets/30/32979.png?updated=1460956472)
+
 ![](https://www.spriters-resource.com/resources/sheets/30/32975.png?updated=1460956472)
 
 ![](https://www.spriters-resource.com/resources/sheets/30/32977.png?updated=1460956472)
+
+![](https://www.spriters-resource.com/resources/sheets/30/32978.png?updated=1460956472)
 
 *Bosses*
 
