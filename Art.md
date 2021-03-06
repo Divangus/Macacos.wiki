@@ -19,7 +19,7 @@ Teenage Mutant Ninja Turtles is a pixel art game. Based on the first season of t
 
 *Bosses*
 
-![](https://www.spriters-resource.com/resources/sheets/48/51016.png?updated=1460959704)
+![](https://github.com/Divangus/Macacos/blob/main/rocksteady.png)
 
 ## Level Art
 The level begins with an animation that shows the turtles entering the burning apartment to rescue April O'Neil, a reporter. The entire level takes place in the hallway of the reporter's apartment, which is in complete chaos. This is evidenced when several enemies, as well as diverse objects that serve as obstacles, confront the player. While all of this is happening, the apartment is surrounded by fire.
