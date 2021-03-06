@@ -1,7 +1,11 @@
 # Mood Analysis
 Teenage Mutant Ninja Turtles is a pixel art game. Based on the first season of the 1987 TMNT TV series.
 ## Concept Art
-## Characters
+As mentioned above, the game is based on the 1987 television series so, it could be assumed, the designers used the designs implemented in the series to base their characters and scenarios.
+### Characters
+![](https://static.wikia.nocookie.net/tmnt/images/0/0e/TMNT-Cells-1-e1410555598843.png/revision/latest/scale-to-width-down/150?cb=20140912220511)
+![](https://static.wikia.nocookie.net/tmnt/images/0/06/TMNT-Cells-13-e1410555309274.png/revision/latest/scale-to-width-down/150?cb=20140912221542)
+![](https://static.wikia.nocookie.net/tmnt/images/6/66/TMNT-Cells-14-e1410555295748.png/revision/latest/scale-to-width-down/150?cb=20140912221641)
 ## Sprites
 *Main Character*
 
@@ -22,7 +26,8 @@ Teenage Mutant Ninja Turtles is a pixel art game. Based on the first season of t
 ![](https://github.com/Divangus/Macacos/blob/main/rocksteady.png)
 
 ## Level Art
-The level begins with an animation that shows the turtles entering the burning apartment to rescue April O'Neil, a reporter. The entire level takes place in the hallway of the reporter's apartment, which is in complete chaos. This is evidenced when several enemies, as well as diverse objects that serve as obstacles, confront the player. While all of this is happening, the apartment is surrounded by fire.
+### Stage 1: Fire Apart
+The level begins with an animation that shows the turtles entering the burning apartment to rescue April O'Neil, a reporter. The entire level takes place in the hallway of the reporter's apartment, which is in complete chaos. This is evidenced when several enemies, as well as diverse objects that serve as obstacles, confront the player. While all of this is happening, the building and several elements such as doors and elevators are surrounded by fire.
 
 At the end of the level, Leonardo encounter the first boss, Rocksteady, who emerges from the ground with a massive drill and has kidnapped April.
 
