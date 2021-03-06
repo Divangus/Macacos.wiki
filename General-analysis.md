@@ -11,7 +11,7 @@ Unlike competitive fighting videogames, in this ones the player will have to pas
 
 Traditional bet 'em ups take place in [scrolling](https://en.wikipedia.org/wiki/Side-scrolling_video_game), two-dimensional (2D) levels, often with a boss at the final of the stage. In this class of videogames, one or more players normally can choose between diferent characters and play againts the [ai](https://en.wikipedia.org/wiki/Artificial_intelligence). Most of these games take place in urban settings and feature crime-fighting and revenge-based plots.
 
-The first beat 'em up game was [Kung-Fu Master](https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)), realeased in 1984. Some other popular games of the genre are [Streets of Rage](https://en.wikipedia.org/wiki/Streets_of_Rage), [Final Fight](http://www.finalfightgame.com/) and [Golden Axe](https://en.wikipedia.org/wiki/Golden_Axe_(video_game))
+The first beat 'em up game was [Kung-Fu Master](https://www.igdb.com/games/kung-fu-master), realeased in 1984. Some other popular games of the genre are [Streets of Rage](https://www.igdb.com/games/streets-of-rage), [Final Fight](https://www.igdb.com/games/final-fight) and [Golden Axe](https://www.igdb.com/games/golden-axe)
 
 ![Image of Kung-Fu Master](https://i.blogs.es/eedc94/kungfu/450_1000.jpg) 
 ###### *Image of Kung-Fu Master(1984)* 
