@@ -2,11 +2,6 @@
 
 # Page content
 
-![Si]()
-
-
-
-
 
 
 # UI Workflow
@@ -65,4 +60,4 @@
 
 # UI navigation map
 
-![Si]()
+![Si](https://lh3.googleusercontent.com/-0k8R8g0bFzw/YEP16R0slYI/AAAAAAAAAis/Wdx0SlViAew0p-E-xFSJmoef3HWWl8QlQCLcBGAsYHQ/s16000/UI%2Bnavigation%2Bmap.jpg)
