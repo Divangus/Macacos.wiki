@@ -19,9 +19,9 @@ The first beat 'em up game was [Kung-Fu Master](https://www.igdb.com/games/kung-
 
 
 # Similar games
+* [Kung-fu Master](https://www.igdb.com/games/kung-fu-master) (1984)
 
-
-
+* [Streets of rage](https://www.igdb.com/games/streets-of-rage) (1991)
 
 
 # Technical Profile
