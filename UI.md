@@ -135,7 +135,7 @@
 # UI navigation map
 
 
-
+#### Finally, we can see the UI navigation map where you will whatch the path the menus follow in the game.
 
 
 ![Si](https://lh3.googleusercontent.com/-0k8R8g0bFzw/YEP16R0slYI/AAAAAAAAAis/Wdx0SlViAew0p-E-xFSJmoef3HWWl8QlQCLcBGAsYHQ/s16000/UI%2Bnavigation%2Bmap.jpg)
