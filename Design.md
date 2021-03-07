@@ -11,11 +11,11 @@ The hit points of the enemies have been calculated with the basic attack of Leon
 #### Enemies:
 Image | Name | Description | Score | Hit points
 ----- | ---- | ----------- | ----- | ----------
-si | * | It's the basic enemy. Attacks punching and kicking you  | 1? | 3
-si | taronja | It's similar to the * but has a shuriken special attack wich can hit you from some distance  | 1? | 3
-si | blanc | It's similat to the * but with a katana. Makes more damage (with a little extra range)? | 1? | 3?
-si | Robot |  |  | 6
-si | taronja amb escopeta | An orange ninja with some type of gun. It can shoot you from some distance or hit you with it | 2? | 6
+si | Purple foot soldier | It's the basic enemy. Attacks punching and kicking you  | 1? | 3
+si | Orange foot soldier | It's similar to the * but has a shuriken special attack wich can hit you from some distance  | 1? | 3
+si | White foot soldier | It's similat to the * but with a katana. Makes more damage (with a little extra range)? | 1? | 3?
+si | Roadkill Rodney |  |  | 6
+si | Orange foot soldier | An orange ninja with some type of gun. It can shoot you from some distance or hit you with it | 2? | 6
 si | rino | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you (from any distance?) and hits you if you get too close| ?? | 20
 
 #### Other:
