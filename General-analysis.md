@@ -19,7 +19,11 @@ The first beat 'em up game was [Kung-Fu Master](https://www.igdb.com/games/kung-
 
 
 # Similar games
-* [Kung-fu Master](https://www.igdb.com/games/kung-fu-master) (1984)
+* [Kung-fu Master](https://www.igdb.com/games/kung-fu-master) (1984), known in Japan as Spartan X, was the first beat 'em up videogame, developed and published in Japan by [Irem](https://en.wikipedia.org/wiki/Irem). In this game, the players control Thomas, the titular Kung-Fu Master, as he fights his way through the five levels of the Devil's Temple in order to rescue his girlfriend Sylvia from the crime boss Mr. X. 
+The gameplay is based with a four-way joystick and two attack buttons to punch and kick. It's a side-scrolling game and punches and kicks can be performed from a standing, crouching or jumping position.
+This game is based on the [Jackie Chan](https://en.wikipedia.org/wiki/Jackie_Chan) movie [Wheels on Meals](https://en.wikipedia.org/wiki/Wheels_on_Meals).
+
+![Image of Kung-Fu Master](https://upload.wikimedia.org/wikipedia/en/8/82/KungFuMaster_arcadeflyer.png) 
 
 * [Streets of rage](https://www.igdb.com/games/streets-of-rage) (1991)
 
