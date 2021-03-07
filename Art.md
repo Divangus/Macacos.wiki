@@ -1,20 +1,19 @@
 # Page content
-1. [Mood Analysis](https://github.com/Divangus/Macacos/wiki/Art/#Mood-Analysis)
+1. [Mood Analysis and Concept Art](https://github.com/Divangus/Macacos/wiki/Art/#Concept-Art)
 
-2. [Concept Art](https://github.com/Divangus/Macacos/wiki/Art/#Concept-Art)
+   1.1. [Characters](https://github.com/Divangus/Macacos/wiki/Art/#Characters)
 
-   2.1. [Characters](https://github.com/Divangus/Macacos/wiki/Art/#Characters)
+   1.2. [Enemies](https://github.com/Divangus/Macacos/wiki/Art/#Enemies)
 
-   2.2. [Enemies](https://github.com/Divangus/Macacos/wiki/Art/#Enemies)
+2. [Sprites](https://github.com/Divangus/Macacos/wiki/Art/#Sprites)
 
-3. [Sprites](https://github.com/Divangus/Macacos/wiki/Art/#Sprites)
+3. [Level Art](https://github.com/Divangus/Macacos/wiki/Art/#Level-Art)
 
-4. [Level Art](https://github.com/Divangus/Macacos/wiki/Art/#Level-Art)
+# Mood Analysis and Concept Art
+Teenage Mutant Ninja Turtles is a pixel art game based on the first season of the [1987 TMNT TV series](https://turtlepedia.fandom.com/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)). The story as well as the concept belongs to the [science fiction](https://en.wikipedia.org/wiki/Science_fiction) genre. The story as well as its concept belongs to the science fiction genre. This can be seen reflected in its characters, while the main characters are mutant turtles, their enemies, among many, robots, ninjas and mutants like Rocksteady, a rhinoceros, or Bebop, a wild boar.
 
-# Mood Analysis
-Teenage Mutant Ninja Turtles is a pixel art game. Based on the first season of the 1987 TMNT TV series.
-## Concept Art
-As mentioned above, the game is based on the 1987 television series so, it could be assumed, the designers used the designs implemented in the series to base their characters and scenarios.
+
+As mentioned above, the game is based on the 1987 television series so, it could be assumed, the designers used the designs implemented in the series to base their characters and scenarios. All the mutant turtles wear the same colorful bandages on their legs, arms and eyes as they do in the TV series. At the same time, they all carry the same type of weapons such as nunchakus and katanas.
 ### Characters
 ![](https://github.com/Divangus/Macacos/blob/main/Art/Concept%20Art/Leonardo.png)
 ![](https://github.com/Divangus/Macacos/blob/main/Art/Concept%20Art/Donatello.png)
