@@ -43,6 +43,9 @@ The TMNT arcade cabinet had a dimensions of 61.0 cm of width, 146.8 cm of height
 ###### *Image of TMNT arcade cabinet* 
 
 # History
+Teenages Mutant Ninja Turtles (TMNT) was released in 1989 as an arcade game. It was based on the American animated serie [*Teenage Mutant Ninja Turtles*](https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)) released in 1987 and produced by [Murakami-Wolf-Swenson](http://www.fredwolffilms.com/) and the French company IDDH.
+First, the game was released only for arcade machines, but in 1990 another version, named *Teenage Mutant Ninja Turtles II: The Arcade Game*, was released for the [Nintendo Entertainment System (NES)](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System).
 
+The game was developed by [Konami](https://www.konami.com/games/eu/es/)
 
 
