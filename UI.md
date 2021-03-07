@@ -10,12 +10,24 @@
 
 ## Start and main menu
 
+When you enter the game the first you see is a short video where the four teenage mutant turtles went out from sewers and makes a transition where the turtles appear in four separated squares.
 
 ![Si](https://1.bp.blogspot.com/-Zn8TihmkQkY/YEPINafhbMI/AAAAAAAAAgI/qWI3sy4Z9ScXjgfyjjHpZE0lvFxhppiqACLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%25282%2529.png)
 
 ![Si](https://i0.wp.com/vgalmanac.com/wp-content/uploads/2018/04/Screenshot_2018-04-16-19-06-23.png?ssl=1)
 
+
+
+After the starting video apears the title of the game and some information from it.
+
+
+
 ![Image of TMNT Intro# ## ### ](https://1.bp.blogspot.com/-FjxEByqLp8g/YEPINvFdTdI/AAAAAAAAAgY/nYPrmzymlFwfihATNtCXEGh2-xU3cQL0wCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%25285%2529.png)
+
+
+Then it jump to another video where you can see gameplay, if you press some button you will go directli to the coin insrting menu.
+
+
 
 ![Si](https://1.bp.blogspot.com/-vnirCrKAIWE/YEPINV2AEVI/AAAAAAAAAgM/sSSWB0ixbUAmeXEuX4YQJaB0M9HAp4UvwCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252815%2529.png)
 
