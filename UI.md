@@ -45,7 +45,19 @@
 
 ![Si](https://1.bp.blogspot.com/-IbwPNDzabkA/YEPIOjs-9ZI/AAAAAAAAAgo/w9ibsbMN81kiuwG2RCTPsLtxuElXb6pIQCLcBGAsYHQ/s16000/Seleccion%2Bde%2Bpersonaje.png)
 
+
+
+
+
+
 ## In game screens
+
+
+
+
+
+#### Befor you start playing there are a short video where we will see the four teenage mutant turtles going to save April.
+
 
 ![Si](https://1.bp.blogspot.com/-YHPVz9lucYI/YEPIMR7W1BI/AAAAAAAAAf0/VzEAAfE5sQ0AmhK-Q11BuXcfd14cgL7oQCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252810%2529.png)
 
@@ -53,7 +65,16 @@
 
 ![Si](https://1.bp.blogspot.com/-C8QM8KKHY_M/YEPIM6UY-7I/AAAAAAAAAf8/9DqQyv4XU1osVFYD0_jZxVAYSMD4ZQzGACLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252812%2529.png)
 
+
+
+#### After the short video will appear the chapter that we are playing and the mission that we have to complete and then you will start playing
+
+
+
 ![Si](https://lh3.googleusercontent.com/-aKFtnb881XA/YEPSnXMCSZI/AAAAAAAAAhc/DhMVfxHyovkV1AGZVfM0OJiRAON-ve2ywCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252818%2529.png)
+  
+
+
 
 ## Back to de main menus
 
@@ -66,6 +87,9 @@
 
 ## Level and geme completed
 
+
+
+
 ![Si](https://lh3.googleusercontent.com/-g3VXN2x8yLM/YEPXigQIIWI/AAAAAAAAAiI/Y6KmqR9ZfJ01Ec5EXxi24WBr1E6CroaWACLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252819%2529.png)
 
 ![Si](https://lh3.googleusercontent.com/-CO2HOtswC-E/YEPXio0SizI/AAAAAAAAAiQ/UVYlfVRW4HkrMpWEb9vlird8DmysWXYbgCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252820%2529.png)
@@ -74,10 +98,24 @@
 
 ![Si](https://lh3.googleusercontent.com/-4PQkJwlUlxs/YEPXisW3HwI/AAAAAAAAAiE/OnrXAeSd8j49cgSUBAxKTqKiYdkzirlJwCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252822%2529.png)
 
+
+
+
 # HUD Analysi
+
+
+
 
 ![Si](https://lh3.googleusercontent.com/-UGZX5z5fuNg/YEPaCFvbxMI/AAAAAAAAAik/YNfADSyms3M1BF9kiXZScOEfE47eLhmWgCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252816%2529.png)
 
+
+
+
+
 # UI navigation map
+
+
+
+
 
 ![Si](https://lh3.googleusercontent.com/-0k8R8g0bFzw/YEP16R0slYI/AAAAAAAAAis/Wdx0SlViAew0p-E-xFSJmoef3HWWl8QlQCLcBGAsYHQ/s16000/UI%2Bnavigation%2Bmap.jpg)
