@@ -43,6 +43,10 @@ As mentioned above, the game is based on the 1987 television series so, it could
 
 * [Rocksteady](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Rocksteady.png)
 
+*Objects*
+
+* [Ball](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Ball.png)
+
 ## Level Art
 ### Stage 1: Fire Apart
 The level begins with an animation that shows the turtles entering the burning apartment to rescue [April O'Neil](https://turtlepedia.fandom.com/wiki/April_O%27Neil), a reporter. The entire level takes place in the hallway of the reporter's apartment, which is in complete chaos. This is evidenced when several enemies, as well as diverse objects that serve as obstacles, confront the player. While all of this is happening, the building and several elements such as doors and elevators are surrounded by fire.
