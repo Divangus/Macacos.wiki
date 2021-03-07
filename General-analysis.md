@@ -25,8 +25,11 @@ This game is based on the [Jackie Chan](https://en.wikipedia.org/wiki/Jackie_Cha
 
 ![Image of Kung-Fu Master](https://upload.wikimedia.org/wikipedia/en/8/82/KungFuMaster_arcadeflyer.png) 
 
-* [Streets of rage](https://www.igdb.com/games/streets-of-rage) (1991) is another side-scrolling beat 'em up video game.
+* [Streets of rage](https://www.igdb.com/games/streets-of-rage) (1991) is another side-scrolling beat 'em up video game developed and published by [Sega](https://www.sega.com/) for [Mega Drive/Genesis](https://es.wikipedia.org/wiki/Mega_Drive). In this game are introduced four main characters: Adam Hunter (a boxer), Axel Stone (skilled martial artist) and Blaze Fielding (judo expert). They are vicenarian ex-police officers and the player will take control of one of them to fight againts Mr. X, an evil mastermind leader of a criminal syndicate, that has taken over the city.
+In this game, enemies walk onto the screen from both sides as well as occasionally appearing from other locations. The player must defeat each opponent to progress through the levels, known as rounds. The player can also pick up weapons, which include knives, bottles, and drainpipes as well as he have special attacks with a limited uses.
+In 2020 was realeased the first new entry in the series since the Sega Mega Drive, [Streets of Rage 4](https://www.igdb.com/games/streets-of-rage-4).
 
+![Image of Streets of Rage](https://i.ytimg.com/vi/cj4_ArAsOhs/maxresdefault.jpg) ![Image of Streets of Rage](https://i.ytimg.com/vi/4vWcRX88y5U/hqdefault.jpg)
 
 # Technical Profile
 
