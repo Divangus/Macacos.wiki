@@ -5,10 +5,36 @@ In the game, Shredder, the lider of the Foot Clan, kidnaped the friend of the Tu
 
 # Analysis of each level
 ## Stage 1
+#### Enemies:
+Image | Name | Description | Score | Hit points
+----- | ---- | ----------- | ----- | ----------
+ | * | It's the basic enemy. Attacks punching and kicking you  |  | 3
+ | taronja | It's similar to the * but has a shuriken special attack wich can hit you from some distance  |  | 3
+ | blanc | It's similat to the * but with a katana. Makes more damage (with a little extra range)? |  | 
+ | Robot |  |  | 6
+ | rino | It's the first boss of the game,  |  | 20
 
+#### Other:
+Image | Name | Description | Score | Hit points
+----- | ---- | ----------- | ----- | ----------
+ |  | It's a giant metal ball, don't get hit | N/A | N/A
 
 # Gameplay
-The game is based in an horizontal scrolling mechanic wich makes you stop every time an enemy or enemies appear and you must defeat them in order to continue through the level. In order to defeat those enemies the player must hit them a specific amount of times(depends of the enemy and the attack) while avoiding getting hit too many times.
+The game is an horizontal scrolling arcade wich makes you stop every time an enemy or enemies appear and you must defeat them in order to continue through the level. In order to defeat those enemies the player must hit them a specific amount of times(depends of the enemy and the attack) while avoiding getting hit too many times to avoid dying.
+
 There are three types of attacks, the basic attack, the throw attak and the jumpkick attack.
 
+The different characters also have different stats. Leonardo has medium range and damage, Raphaelo and Michelangelo have short range and high damage and Donatello has high range and low damage.
+### Events
+The events of the game are triggered by the players position and restrained by the presence of enemies.
+
+When you enter the level, you activate the first spawn of enemies and the screen does not scroll as you advance. Once you have cleared all the enemies a floating arrow appears and indicates that you can advance further. This mechanic repeats during all the levels, although, at some points in the game, there are additional spawns in the same space of the level that triggers enemy spawns when your character passses in fornt of them.
+
 # Controls
+In the original arcade console you have one joystick and two buttons. The joystick controls the movement of the character while one button is for attacking and the other one for jumping.
+
+#### Special moves:
+* For the throw attack: Double click the attack button while close to the enemy and in front of it to throw it backwards.(Does not work on bosses)
+* For the jumpkick attack: Press the jump button and, while jumping, press the attack button.
+# 
+If you play the game with a keyboard you can assing the controls to any keys.
