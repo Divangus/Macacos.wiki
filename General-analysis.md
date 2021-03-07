@@ -36,10 +36,11 @@ In 2020 was realeased the first new entry in the series since the Sega Mega Driv
 ###### *Streets of Rage in-game footage* 
 
 # Technical Profile
+Teenage Mutant Ninja Turtles was played on his own arcade cabinet, like all the arcade games of that time.
+The TMNT arcade cabinet had a dimensions of 61.0 cm of width, 146.8 cm of height and 57.8 cm of depth, it uses a 68000 running at 8 MHz for a CPU, along with a Z80 running at 3.58 MHz. Uses 5 different sound chips, they are 1 YM2151 running at 3.58 MHz, an 007232 chip, a uPD7759 at 0.64 MHz, analog sound samples, and a custom chip.
 
-
-
-
+![Image of Kung-Fu Master](https://images-na.ssl-images-amazon.com/images/I/61eRdhS1tyL._AC_SL1070_.jpg)
+###### *Image of TMNT arcade cabinet* 
 
 # History
 
