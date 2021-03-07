@@ -10,7 +10,7 @@
 
 ## Start and main menu
 
-When you enter the game the first you see is a short video where the four teenage mutant turtles went out from sewers and makes a transition where the turtles appear in four separated squares.
+#### When you enter the game the first you see is a short video where the four teenage mutant turtles went out from sewers and makes a transition where the turtles appear in four separated squares. ####
 
 ![Si](https://1.bp.blogspot.com/-Zn8TihmkQkY/YEPINafhbMI/AAAAAAAAAgI/qWI3sy4Z9ScXjgfyjjHpZE0lvFxhppiqACLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%25282%2529.png)
 
@@ -18,22 +18,30 @@ When you enter the game the first you see is a short video where the four teenag
 
 
 
-After the starting video apears the title of the game and some information from it.
+#### After the starting video apears the title of the game and some information from it.
 
 
 
 ![Image of TMNT Intro# ## ### ](https://1.bp.blogspot.com/-FjxEByqLp8g/YEPINvFdTdI/AAAAAAAAAgY/nYPrmzymlFwfihATNtCXEGh2-xU3cQL0wCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%25285%2529.png)
 
 
-Then it jump to another video where you can see gameplay, if you press some button you will go directli to the coin insrting menu.
+#### Then it jump to another video where you can see gameplay, if you press some button you will go directli to the coin inserting menu.
 
 
 
 ![Si](https://1.bp.blogspot.com/-vnirCrKAIWE/YEPINV2AEVI/AAAAAAAAAgM/sSSWB0ixbUAmeXEuX4YQJaB0M9HAp4UvwCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252815%2529.png)
 
+
+#### After the gameplay video appears some information of Leonardo and the next thing that are shown is de leaderboard of the ten best players with the higher punctuation. And we have to remember that if you press eny button you will go inmediately to the coin inserting menu.
+
+
 ![Si](https://1.bp.blogspot.com/-VRB-VzK4-C4/YEPIOdELuoI/AAAAAAAAAgc/iUFa3FGGjzw-fEANA12L56cf58-xXNptwCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%25287%2529.png)
 
 ![Si](https://1.bp.blogspot.com/-fuJ2TBaOmIc/YEPIOWCVOmI/AAAAAAAAAgg/jgf3YMSvx1MghcMUdaa5QEPV8fTLEq8AQCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%25288%2529.png)
+
+
+#### We finally are in the coin inserting menu, here we can isert a coin with the start button, every coin is a Live for the character then when you have inserted at least one coin you can press the action button to start the game.
+
 
 ![Si](https://1.bp.blogspot.com/-IbwPNDzabkA/YEPIOjs-9ZI/AAAAAAAAAgo/w9ibsbMN81kiuwG2RCTPsLtxuElXb6pIQCLcBGAsYHQ/s16000/Seleccion%2Bde%2Bpersonaje.png)
 
