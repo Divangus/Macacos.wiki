@@ -1,3 +1,16 @@
+# Page content
+1. [Mood Analysis](https://github.com/Divangus/Macacos/wiki/Art/#Mood-Analysis)
+
+2. [Concept Art](https://github.com/Divangus/Macacos/wiki/Art/#Concept-Art)
+
+   2.1. [Characters](https://github.com/Divangus/Macacos/wiki/Art/#Characters)
+
+   2.2. [Enemies](https://github.com/Divangus/Macacos/wiki/Art/#Enemies)
+
+3. [Sprites](https://github.com/Divangus/Macacos/wiki/Art/#Sprites)
+
+4. [Level Art](https://github.com/Divangus/Macacos/wiki/Art/#Level-Art)
+
 # Mood Analysis
 Teenage Mutant Ninja Turtles is a pixel art game. Based on the first season of the 1987 TMNT TV series.
 ## Concept Art
@@ -15,21 +28,21 @@ As mentioned above, the game is based on the 1987 television series so, it could
 ## Sprites
 *Main Character*
 
-![](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Leonardo.png)
+* [Leonardo](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Leonardo.png)
 
 *Enemies*
 
-![](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Purple%20Ninja.png)
+* [Purple Ninja](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Purple%20Ninja.png)
 
-![](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Orange%20Ninja.png)
+* [Orange Ninja](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Orange%20Ninja.png)
 
-![](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/White%20Ninja.png)
+* [White Ninja](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/White%20Ninja.png)
 
-![](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Robots.png)
+* [Robots](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Robots.png)
 
 *Bosses*
 
-![Rocksteady](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Rocksteady.png)
+* [Rocksteady](https://github.com/Divangus/Macacos/blob/main/Art/Sprites/Rocksteady.png)
 
 ## Level Art
 ### Stage 1: Fire Apart
