@@ -4,20 +4,24 @@ The game takes us to the univers of the Teenage Mutant Ninja Turtles or TMNT whe
 In the game, Shredder, the lider of the Foot Clan, kidnaped the friend of the Turtles April O'Neil and their master Splinter. They must chase and fight the Foot Clan and their liders in order to rescue their comrades.
 
 # Analysis of each level
+## Difficulty
+As in most of the arcade games there is no difficulty, the game gets more complicated as you advance by spawning more and more powerful enemies.
 ## Stage 1
+The hit points of the enemies have been calculated with the basic attack of Leonardo
 #### Enemies:
 Image | Name | Description | Score | Hit points
 ----- | ---- | ----------- | ----- | ----------
- | * | It's the basic enemy. Attacks punching and kicking you  |  | 3
- | taronja | It's similar to the * but has a shuriken special attack wich can hit you from some distance  |  | 3
- | blanc | It's similat to the * but with a katana. Makes more damage (with a little extra range)? |  | 
- | Robot |  |  | 6
- | rino | It's the first boss of the game,  |  | 20
+si | * | It's the basic enemy. Attacks punching and kicking you  | 1? | 3
+si | taronja | It's similar to the * but has a shuriken special attack wich can hit you from some distance  | 1? | 3
+si | blanc | It's similat to the * but with a katana. Makes more damage (with a little extra range)? | 1? | 3?
+si | Robot |  |  | 6
+si | taronja amb escopeta | An orange ninja with some type of gun. It can shoot you from some distance or hit you with it | 2? | 6
+si | rino | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you (from any distance?) and hits you if you get too close| ?? | 20
 
 #### Other:
 Image | Name | Description | Score | Hit points
 ----- | ---- | ----------- | ----- | ----------
- |  | It's a giant metal ball, don't get hit | N/A | N/A
+si |  | It's a giant metal ball, don't get hit | N/A | N/A
 
 # Gameplay
 The game is an horizontal scrolling arcade wich makes you stop every time an enemy or enemies appear and you must defeat them in order to continue through the level. In order to defeat those enemies the player must hit them a specific amount of times(depends of the enemy and the attack) while avoiding getting hit too many times to avoid dying.
