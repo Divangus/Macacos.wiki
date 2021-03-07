@@ -16,12 +16,13 @@ si | Orange foot soldier | It's similar to the purple foot soldier but has a shu
 si | White foot soldier | It's similat to the purple foot soldier but with a dagger or a katana. Makes more damage and the ones with katana have a little extra range | 1 | 3
 si | Roadkill Rodney | A white robot that chases you and hits you with an electric whip. It can also inmobilize you by throwing  | 1 | 6
 si | Orange foot soldier with gun | An orange ninja with some type of gun. It can shoot you from some distance or hit you with it | 1 | 3
-si | Rocksteady | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you (from any distance?) and hits you if you get too close| 1 | 20
+si | Rocksteady | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you from any distance and hits you if you get too close| 1 | 20
 
 #### Other:
 Image | Name | Description | Score | Hit points
 ----- | ---- | ----------- | ----- | ----------
 si |  | It's a giant metal ball, don't get hit | N/A | N/A
+si | Shuriken | A shuriken thrown by some of the orange foot soldiers. If you hit one in mid-air you destroy it | 1 | 1
 
 # Gameplay
 The game is an horizontal scrolling arcade wich makes you stop every time an enemy or enemies appear and you must defeat them in order to continue through the level. In order to defeat those enemies the player must hit them a specific amount of times(depends of the enemy and the attack) while avoiding getting hit too many times to avoid dying.
