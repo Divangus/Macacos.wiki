@@ -13,15 +13,15 @@ Image | Name | Description | Score | Hit points
 ----- | ---- | ----------- | ----- | ----------
 si | Purple foot soldier | It's the basic enemy. Attacks punching and kicking you  | 1 | 3
 si | Orange foot soldier | It's similar to the purple foot soldier but has a shuriken special attack wich can hit you from some distance  | 1 | 3
-si | White foot soldier | It's similat to the purple foot soldier but with a dagger or a katana. Makes more damage and the ones with katana have a little extra range | 1 | 3
+si | White foot soldier | It's similat to the purple foot soldier but a katana. Makes more damage and has a little extra range | 1 | 3
 si | Roadkill Rodney | A white robot that chases you and hits you with an electric whip. It can also inmobilize you by throwing  | 1 | 6
 si | Orange foot soldier with gun | An orange ninja with some type of gun. It can shoot you from some distance or hit you with it | 1 | 3
-si | Rocksteady | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you from any distance and hits you if you get too close| 1 | 20
+si | Rocksteady | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you from any distance and hits you if you get too close and charges to you if you get too far| 1 | 20
 
 #### Other:
 Image | Name | Description | Score | Hit points
 ----- | ---- | ----------- | ----- | ----------
-si |  | It's a giant metal ball, don't get hit | N/A | N/A
+si | The ball | It's a giant metal ball that rolls through the screen, don't get hit | N/A | N/A
 si | Shuriken | A shuriken thrown by some of the orange foot soldiers. If you hit one in mid-air you destroy it | 1 | 1
 
 # Gameplay
