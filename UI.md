@@ -78,6 +78,10 @@
 
 ## Back to de main menus
 
+
+#### When you lose all the lives will appear a countdown of ten seconds where you can add more coins to have more lives. If you don't add more lives will pop out a game over message and you will return to the coin inserting menu.
+
+
 ![Si](https://1.bp.blogspot.com/-Exdt5nAH6ps/YEPINBJW0kI/AAAAAAAAAgA/1dIaos1euEMtwxOinhk-xx43IEI4WLR8ACLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252813%2529.png)
 
 ![Si](https://1.bp.blogspot.com/--ujHXZ7aTg4/YEPINNU-GCI/AAAAAAAAAgE/P3KWa796_oM27RSF8RCdCd7dLm0mrd1DACLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252814%2529.png)
@@ -89,8 +93,17 @@
 
 
 
+#### When you complete a level appears an image where you can see what happens after completing it.
+
+
 
 ![Si](https://lh3.googleusercontent.com/-g3VXN2x8yLM/YEPXigQIIWI/AAAAAAAAAiI/Y6KmqR9ZfJ01Ec5EXxi24WBr1E6CroaWACLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252819%2529.png)
+
+
+
+#### When you beat the game will pop out a epiloge text and then the credits where we can see a simple animation wher the four teenage mutant turtles go from the right to the left. And finally appears a game over screen and return to the coin inserting menu.
+
+
 
 ![Si](https://lh3.googleusercontent.com/-CO2HOtswC-E/YEPXio0SizI/AAAAAAAAAiQ/UVYlfVRW4HkrMpWEb9vlird8DmysWXYbgCLcBGAsYHQ/s16000/Captura%2Bde%2Bpantalla%2B%252820%2529.png)
 
