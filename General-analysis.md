@@ -46,6 +46,12 @@ The TMNT arcade cabinet had a dimensions of 61.0 cm of width, 146.8 cm of height
 Teenages Mutant Ninja Turtles (TMNT) was released in 1989 as an arcade game. It was based on the American animated serie [*Teenage Mutant Ninja Turtles*](https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)) released in 1987 and produced by [Murakami-Wolf-Swenson](http://www.fredwolffilms.com/) and the French company IDDH.
 First, the game was released only for arcade machines, but in 1990 another version, named *Teenage Mutant Ninja Turtles II: The Arcade Game*, was released for the [Nintendo Entertainment System (NES)](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System).
 
-The game was developed by [Konami](https://www.konami.com/games/eu/es/)
+The game was developed by [Konami](https://www.konami.com/games/eu/es/), a Japanese entertainment and gambling conglomerate. It produces and distributes trading cards, anime, tokusatsu, slot machines, pachinko machines, and arcade cabinets, as well as beeing a video game developer and publisher. Konami has published videogames like [Metal Gear](https://www.igdb.com/games/metal-gear), [Silent hill](https://www.igdb.com/games/silent-hill), [Castlevania](https://www.igdb.com/games/castlevania), [Contra](https://www.igdb.com/games/contra) or [Yu-Gi-Oh!](https://en.wikipedia.org/wiki/Yu-Gi-Oh!_Trading_Card_Game).
+The company originated in 1969 as a jukebox rental and repair business by Kagemasa Kōzuki, who remains the company's chairman, but he decides to transform the business into a manufacturer of amusement machines for video arcades. Their first coin-operated video game was released in 1978, and they began exporting products to the United States the following year.
+
+![Konami logo](https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/0015/6978/brand.gif?itok=IJV7I4cp)
+###### *Konami's logotype*
+![Metal Gear](https://upload.wikimedia.org/wikipedia/en/b/bd/Metal_Gear_cover.jpg)
+###### *Metal Gear (1987) cover art*
 
 
