@@ -11,12 +11,12 @@ The hit points of the enemies have been calculated with the basic attack of Leon
 #### Enemies:
 Image | Name | Description | Score | Hit points
 ----- | ---- | ----------- | ----- | ----------
-si | Purple foot soldier | It's the basic enemy. Attacks punching and kicking you  | 1? | 3
-si | Orange foot soldier | It's similar to the * but has a shuriken special attack wich can hit you from some distance  | 1? | 3
-si | White foot soldier | It's similat to the * but with a katana. Makes more damage (with a little extra range)? | 1? | 3?
-si | Roadkill Rodney |  |  | 6
-si | Orange foot soldier | An orange ninja with some type of gun. It can shoot you from some distance or hit you with it | 2? | 6
-si | rino | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you (from any distance?) and hits you if you get too close| ?? | 20
+si | Purple foot soldier | It's the basic enemy. Attacks punching and kicking you  | 1 | 3
+si | Orange foot soldier | It's similar to the purple foot soldier but has a shuriken special attack wich can hit you from some distance  | 1 | 3
+si | White foot soldier | It's similat to the purple foot soldier but with a dagger or a katana. Makes more damage and the ones with katana have a little extra range | 1 | 3
+si | Roadkill Rodney | A white robot that chases you and hits you with an electric whip. It can also inmobilize you by throwing  | 1 | 6
+si | Orange foot soldier with gun | An orange ninja with some type of gun. It can shoot you from some distance or hit you with it | 1 | 3
+si | Rocksteady | It's the first boss of the game, a mutant rhino with an assault rifle that can shoot you (from any distance?) and hits you if you get too close| 1 | 20
 
 #### Other:
 Image | Name | Description | Score | Hit points
