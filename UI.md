@@ -123,6 +123,13 @@
 
 
 
+#### Orange: Whats your character depending of the colot of the number
+#### Red: The number of lives the player have
+#### Purple: The cuantity of HP that the player have, if you miss all of this you will lose one live
+#### Yellow: The points the player have
+#### Green: Sign that tells you where to go
+
+
 
 
 # UI navigation map
