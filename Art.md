@@ -37,5 +37,5 @@ The level begins with an animation that shows the turtles entering the burning a
 
 At the end of the level, Leonardo encounter the first boss, Rocksteady, who emerges from the ground with a massive drill and has kidnapped April.
 
-![](https://www.spriters-resource.com/resources/sheets/4/4249.png?updated=1460953437)
+![](https://github.com/Divangus/Macacos/blob/main/Art/Level%201/Scene.png)
 
