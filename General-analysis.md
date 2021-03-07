@@ -30,7 +30,7 @@ This game is based on the [Jackie Chan](https://en.wikipedia.org/wiki/Jackie_Cha
 In this game, enemies walk onto the screen from both sides as well as occasionally appearing from other locations. The player must defeat each opponent to progress through the levels, known as rounds. The player can also pick up weapons, which include knives, bottles, and drainpipes as well as he have special attacks with a limited uses.
 In 2020 was realeased the first new entry in the series since the Sega Mega Drive, [Streets of Rage 4](https://www.igdb.com/games/streets-of-rage-4).
 
-![Image of Streets of Rage](https://i.pinimg.com/originals/e6/1d/6e/e61d6e6c577ca1f7042753b270130685.jpg)
+![Image of Streets of Rage](https://static.wikia.nocookie.net/sega/images/3/33/Streets_of_Rage.jpg/revision/latest/smart/width/200/height/200?cb=20150709172036)
 ###### *Streets of Rage cover art* 
 ![Image of Streets of Rage](https://i.ytimg.com/vi/4vWcRX88y5U/hqdefault.jpg)
 ###### *Streets of Rage in-game footage* 
