@@ -23,13 +23,17 @@ The first beat 'em up game was [Kung-Fu Master](https://www.igdb.com/games/kung-
 The gameplay is based with a four-way joystick and two attack buttons to punch and kick. It's a side-scrolling game and punches and kicks can be performed from a standing, crouching or jumping position.
 This game is based on the [Jackie Chan](https://en.wikipedia.org/wiki/Jackie_Chan) movie [Wheels on Meals](https://en.wikipedia.org/wiki/Wheels_on_Meals).
 
-![Image of Kung-Fu Master](https://upload.wikimedia.org/wikipedia/en/8/82/KungFuMaster_arcadeflyer.png) 
+![Image of Kung-Fu Master](https://cdn.shopify.com/s/files/1/0089/4550/0260/products/kungfu2_8776018e-6936-4be4-910e-1e3ba037d7b0_300x.jpg?v=1568295736)
+###### *Image of Kung-Fu Master arcade cabinet* 
 
 * [Streets of rage](https://www.igdb.com/games/streets-of-rage) (1991) is another side-scrolling beat 'em up video game developed and published by [Sega](https://www.sega.com/) for [Mega Drive/Genesis](https://es.wikipedia.org/wiki/Mega_Drive). In this game are introduced four main characters: Adam Hunter (a boxer), Axel Stone (skilled martial artist) and Blaze Fielding (judo expert). They are vicenarian ex-police officers and the player will take control of one of them to fight againts Mr. X, an evil mastermind leader of a criminal syndicate, that has taken over the city.
 In this game, enemies walk onto the screen from both sides as well as occasionally appearing from other locations. The player must defeat each opponent to progress through the levels, known as rounds. The player can also pick up weapons, which include knives, bottles, and drainpipes as well as he have special attacks with a limited uses.
 In 2020 was realeased the first new entry in the series since the Sega Mega Drive, [Streets of Rage 4](https://www.igdb.com/games/streets-of-rage-4).
 
-![Image of Streets of Rage](https://i.ytimg.com/vi/cj4_ArAsOhs/maxresdefault.jpg) ![Image of Streets of Rage](https://i.ytimg.com/vi/4vWcRX88y5U/hqdefault.jpg)
+![Image of Streets of Rage](https://i.pinimg.com/originals/e6/1d/6e/e61d6e6c577ca1f7042753b270130685.jpg)
+###### *Streets of Rage cover art* 
+![Image of Streets of Rage](https://i.ytimg.com/vi/4vWcRX88y5U/hqdefault.jpg)
+###### *Streets of Rage in-game footage* 
 
 # Technical Profile
 
