@@ -25,7 +25,7 @@ This game is based on the [Jackie Chan](https://en.wikipedia.org/wiki/Jackie_Cha
 
 ![Image of Kung-Fu Master](https://upload.wikimedia.org/wikipedia/en/8/82/KungFuMaster_arcadeflyer.png) 
 
-* [Streets of rage](https://www.igdb.com/games/streets-of-rage) (1991)
+* [Streets of rage](https://www.igdb.com/games/streets-of-rage) (1991) is another side-scrolling beat 'em up video game.
 
 
 # Technical Profile
