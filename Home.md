@@ -1,5 +1,5 @@
 # Teenage Mutant Ninja Turtles (TMNT)
-**Teenage Mutant Ninja Turtles** is an arcade game produced by [Konami](https://www.konami.com/en/) and released in 1989 for the arcade machines of that time. It's a beat 'em up videogame based on the animated serie of the 1987.
+**Teenage Mutant Ninja Turtles** is an arcade game produced by [Konami](https://www.konami.com/en/) and released in 1989 for the arcade machines of that time. It's a beat 'em up videogame based on the [animated serie](https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)) of the 1987.
 
 In this game the evil Shredder kidnaps they friend April O'Neil and his mentor Splinter. The objective of our protagonists is to rescue their friends and defeat Shredder. The player will have the option to take control of one of the four turtles and pass throught different levels and bosses.
 
