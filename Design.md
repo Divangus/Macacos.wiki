@@ -33,7 +33,7 @@ There are three types of attacks, the basic attack, the throw attak and the jump
 
 The different characters also have different stats. Leonardo has medium range and damage, Raphaelo and Michelangelo have short range and high damage and Donatello has high range and low damage.
 
-![]()
+![](https://github.com/Divangus/Macacos/blob/main/Images%20Design/Gameplay.png)
 ### Events
 The events of the game are triggered by the players position and restrained by the presence of enemies.
 
