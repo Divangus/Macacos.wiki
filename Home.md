@@ -22,10 +22,6 @@ Joan Castellvi Carranza
 * a
 * Github: [PinChimera](https://github.com/PinChimera)
 
-Llorenç Capó Ripoll
-* a
-* Github: [LlorencCapo](https://github.com/LlorencCapo)
-
 # Index
 1. [Home](https://github.com/Divangus/Macacos/wiki)
 2. [General Analysis](https://github.com/Divangus/Macacos/wiki/General-analysis)
